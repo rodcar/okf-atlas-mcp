@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/rodcar/okf-atlas-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rodcar/okf-atlas-mcp/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![OKF BundleDex](https://bundledex.net/static-badge.svg)](https://bundledex.net)
 
 `okf-atlas-mcp` is a TypeScript MCP server for navigating OKF knowledge bundles.
 
